@@ -1,0 +1,13 @@
+runtime:
+  experiment_name: cifar10_ab_compare
+
+compare:
+  # 可用命令行 --baseline-ckpt 覆盖
+  baseline_ckpt: ""
+  finetune_epochs: 2
+  finetune_lr: 0.0005
+  finetune_weight_decay: 0.01
+  scratch_epochs: 2
+  scratch_lr: 0.0005
+  scratch_weight_decay: 0.01
+  enable_latency: false

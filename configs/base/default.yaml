@@ -1,0 +1,6 @@
+runtime:
+  experiment_root: experiments
+  experiment_name: cifar10_depth_merge
+  device: cuda
+  seed: 42
+  use_tensorboard: true

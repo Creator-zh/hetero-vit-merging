@@ -1,0 +1,6 @@
+data:
+  name: imagenet100
+  root: data/raw/imagenet100
+  batch_size: 128
+  num_workers: 8
+  image_size: 224

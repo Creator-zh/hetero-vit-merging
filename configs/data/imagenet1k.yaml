@@ -1,0 +1,6 @@
+data:
+  name: imagenet1k
+  root: data/raw/imagenet1k
+  batch_size: 256
+  num_workers: 12
+  image_size: 224

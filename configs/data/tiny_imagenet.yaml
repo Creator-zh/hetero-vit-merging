@@ -1,0 +1,6 @@
+data:
+  name: tiny_imagenet
+  root: data/raw/tiny_imagenet
+  batch_size: 128
+  num_workers: 4
+  image_size: 64

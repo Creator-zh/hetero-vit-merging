@@ -1,0 +1,7 @@
+runtime:
+  experiment_name: cifar10_param_merge
+merge:
+  target_depth: 4
+  cost_mode: variance
+  ot_alpha: 0.6
+  layer_importance: [1.0, 1.2, 1.1, 1.0, 1.0, 0.9, 0.8, 0.7]

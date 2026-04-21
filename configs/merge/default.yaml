@@ -1,0 +1,6 @@
+merge:
+  target_depth: 4
+  cost_mode: variance
+  ot_alpha: 0.5
+  # 若不提供 layer_importance，则默认使用均匀权重。
+  # layer_importance: [1, 1, 1, 1, 1, 1, 1, 1]

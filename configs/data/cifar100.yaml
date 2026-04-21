@@ -1,0 +1,6 @@
+data:
+  name: cifar100
+  root: data/raw/cifar100
+  batch_size: 64
+  num_workers: 2
+  image_size: 32

@@ -1,0 +1,6 @@
+data:
+  name: cub200
+  root: data/raw/cub200
+  batch_size: 32
+  num_workers: 4
+  image_size: 224
